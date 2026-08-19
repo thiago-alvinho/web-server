@@ -7,15 +7,15 @@ app.get('', (req, res) => {
 })
 
 app.get('/about', (req, res) => {
-    res.send('About Page')
+    res.send('<h1>About</h1>')
 })
 
 app.get('/help', (req, res) => {
     res.send('Help Page')
 })
 
-app.get('/wether', (req, res) => {
-    res.send('Wether Page')
+app.get('/weather', (req, res) => {
+    res.send({ forecast: 'overcast', location: 'Nova Iguaçu'})
 })
 
 app.listen('3000', () => {
